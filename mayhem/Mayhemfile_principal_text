@@ -1,0 +1,9 @@
+project: savantenvs/candid
+target: principal_text
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/principal_text/testsuite
+cmds:
+  - cmd: /mayhem/principal_text
+    timeout: 10
+    libfuzzer: true

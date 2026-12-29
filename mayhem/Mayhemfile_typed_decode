@@ -1,0 +1,9 @@
+project: savantenvs/candid
+target: typed_decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/typed_decode/testsuite
+cmds:
+  - cmd: /mayhem/typed_decode
+    timeout: 10
+    libfuzzer: true

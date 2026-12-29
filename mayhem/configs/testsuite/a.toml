@@ -1,0 +1,5 @@
+[random]
+width = 3
+depth = 4
+[random.text]
+text = "ascii"

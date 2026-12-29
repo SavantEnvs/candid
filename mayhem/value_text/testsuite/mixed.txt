@@ -1,0 +1,1 @@
+(42 : nat8, "hello", opt true, vec {1;2;3}, record {a=1; b=2}, variant {x}, principal "aaaaa-aa", blob "\00\ff")

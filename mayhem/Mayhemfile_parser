@@ -1,0 +1,9 @@
+project: savantenvs/candid
+target: parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/parser/testsuite
+cmds:
+  - cmd: /mayhem/parser
+    timeout: 10
+    libfuzzer: true

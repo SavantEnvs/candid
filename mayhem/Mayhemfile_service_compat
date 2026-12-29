@@ -1,0 +1,9 @@
+project: savantenvs/candid
+target: service_compat
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/service_compat/testsuite
+cmds:
+  - cmd: /mayhem/service_compat
+    timeout: 10
+    libfuzzer: true

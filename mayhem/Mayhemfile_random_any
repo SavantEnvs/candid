@@ -1,0 +1,9 @@
+project: savantenvs/candid
+target: random_any
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/random_any/testsuite
+cmds:
+  - cmd: /mayhem/random_any
+    timeout: 10
+    libfuzzer: true

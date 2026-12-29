@@ -1,0 +1,9 @@
+project: savantenvs/candid
+target: configs
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/configs/testsuite
+cmds:
+  - cmd: /mayhem/configs
+    timeout: 10
+    libfuzzer: true

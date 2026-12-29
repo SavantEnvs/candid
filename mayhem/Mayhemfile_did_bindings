@@ -1,0 +1,9 @@
+project: savantenvs/candid
+target: did_bindings
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/did_bindings/testsuite
+cmds:
+  - cmd: /mayhem/did_bindings
+    timeout: 10
+    libfuzzer: true

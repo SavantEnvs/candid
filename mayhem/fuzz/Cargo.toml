@@ -1,0 +1,88 @@
+[package]
+name = "candid-mayhem-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+serde_bytes = "0.11"
+serde = "1.0.115"
+
+[dependencies.candid]
+path = "../../rust/candid"
+features = ["all"]
+
+[dependencies.candid_parser]
+path = "../../rust/candid_parser"
+features = ["random"]
+
+[dependencies.ic_principal]
+path = "../../rust/ic_principal"
+
+# Own workspace: keeps upstream's workspace and Cargo.lock untouched.
+[workspace]
+members = ["."]
+
+[[bin]]
+name = "parser"
+path = "fuzz_targets/parser.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "type_decoder"
+path = "fuzz_targets/type_decoder.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "value_text"
+path = "fuzz_targets/value_text.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "did_check"
+path = "fuzz_targets/did_check.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "did_bindings"
+path = "fuzz_targets/did_bindings.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "service_compat"
+path = "fuzz_targets/service_compat.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "typed_decode"
+path = "fuzz_targets/typed_decode.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "principal_text"
+path = "fuzz_targets/principal_text.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "random_any"
+path = "fuzz_targets/random_any.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "configs"
+path = "fuzz_targets/configs.rs"
+test = false
+doc = false

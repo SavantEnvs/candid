@@ -1,0 +1,9 @@
+project: savantenvs/candid
+target: value_text
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/value_text/testsuite
+cmds:
+  - cmd: /mayhem/value_text
+    timeout: 10
+    libfuzzer: true
